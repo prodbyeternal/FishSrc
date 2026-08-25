@@ -1,6 +1,33 @@
 # FishSrc
 Port of the GoldSrc movement physics for How to Fish
 
+Implemented:
+
+- GoldSrc ground acceleration and friction (`PM_Accelerate`, `PM_Friction`)
+- GoldSrc air acceleration and the 30 units/s air wish-speed cap (`PM_AirAccelerate`)
+- air strafing and bunnyhopping
+- the HLSDK mega-bunny speed limiter
+- GoldSrc gravity and jump impulse converted from inches to Unity metres
+- GoldSrc-style water friction, acceleration, sinking, and swim jump velocity
+- additive weapon recoil and explosion boost handling
+- GoldSrc units/s speedometer
+- centre-screen crosshair
+- projectiles spawned along the centre-camera ray instead of the physical barrel direction
+
+## Build
+
+```powershell
+dotnet build .\HowToFishGoldSrc\HowToFishGoldSrc.csproj -c Release
+```
+
+To stage the built DLL directly into the supplied game install:
+
+```powershell
+dotnet build .\HowToFishGoldSrc\HowToFishGoldSrc.csproj -c Release -p:StageToGame=true
+```
+
+Configuration is generated at `BepInEx/config/com.ethhh.howtofish.goldsrc.cfg` after the first launch.
+
 Half Life 1 SDK LICENSE
 ======================
 
