@@ -1,8 +1,6 @@
 # FishSrc
 Port of the GoldSrc movement physics for How to Fish
 
-The mod uses some form of the Valve HLSDK.
-
 Half Life 1 SDK LICENSE
 ======================
 
